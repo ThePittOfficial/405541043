@@ -1,0 +1,19 @@
+#include <iostream>
+int main() {
+ double voltage = 0.0;
+     double resistance = 0.0;
+         std::cout << "Enter voltage (V): ";
+         std::cin >> voltage;
+         std::cout << "Enter Resistance (Ohm) ";
+         std::cin >> resistance;
+if (resistance <= 0) {
+    std::cout << "Invalid Resistance!\n";
+} else {
+double current = voltage / resistance;
+double power = voltage * current;
+ 
+std::cout << "current: " <<current << "A\n";
+std::cout << "power: " << power << "W\n";
+}
+return 0;
+}
